@@ -19,7 +19,7 @@ kotlin {
 
     sourceSets {
         jsMain.dependencies {
-            implementation("ru.ought.kotx:core:0.0.1")
+            implementation("ru.ought.kotx:kotx:0.0.1")
             api("org.jetbrains.kotlin-wrappers:kotlin-react:2026.9.0-19.2.8")
         }
         jsTest.dependencies {

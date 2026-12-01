@@ -13,7 +13,7 @@ Add the library to `jsMain.dependencies`.
 implementation("ru.ought.kotx:kotx-react:0.0.1")
 ```
 
-For standalone library builds, KotXReact includes the sibling `KotX` checkout when present. Apps that use KotX state APIs also declare `ru.ought.kotx:core` as a direct dependency. See the [React To-Do example](../Examples/ReactToDo/README.md) for the full setup.
+For standalone library builds, KotXReact includes the sibling `KotX` checkout when present. Apps that use KotX state APIs also declare `ru.ought.kotx:kotx` as a direct dependency. See the [React To-Do example](../Examples/ReactToDo/README.md) for the full setup.
 
 ## Use GitHub sources
 
@@ -47,7 +47,7 @@ In your application's `build.gradle.kts`, add KotXReact to the `jsMain` dependen
 kotlin {
     sourceSets.jsMain.dependencies {
         implementation("ru.ought.kotx:kotx-react:0.0.1")
-        implementation("ru.ought.kotx:core:0.0.1") // For apps that use KotX state APIs.
+        implementation("ru.ought.kotx:kotx:0.0.1") // For apps that use KotX state APIs.
     }
 }
 ```

@@ -1,4 +1,4 @@
-package ru.ought.kotx.react
+package ru.ought.kotx.react.utils
 
 import react.dom.client.createRoot
 import web.dom.document
