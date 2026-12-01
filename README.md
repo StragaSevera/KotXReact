@@ -66,4 +66,4 @@ val Title = ObservingFC {
 
 The component subscribes to the sources read synchronously by the last committed render and releases them on unmount. A newly subscribed source triggers a follow-up render to catch writes between render and subscription. Keep the observable sources stable across renders so this follow-up can settle.
 
-Run the browser tests with `./gradlew jsBrowserTest`. Chrome is required. Set `CHROME_BIN` if Karma cannot find it.
+Run the browser tests with `./gradlew jsBrowserTest`. Tests use Kotlin's experimental Playwright browser runner with headless Chromium. Playwright downloads the required browser on the first run; a system Chrome installation is not required.

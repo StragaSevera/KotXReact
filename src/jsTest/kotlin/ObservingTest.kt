@@ -14,7 +14,7 @@ import ru.ought.kotx.react.utils.MountedRoot
 import ru.ought.kotx.reaction.InvalidationListener
 import ru.ought.kotx.tracking.SubscriptionSource
 
-@Suppress("unused")
+@Suppress("LocalVariableName")
 val ObservingTests by testSuite {
     test("ObservingFC forwards props and rerenders when a source read in its body changes") {
         val source = TestSource("first")
@@ -31,7 +31,7 @@ val ObservingTests by testSuite {
     }
 
     test("ObservingFC sets the component display name") {
-        val Reader = ObservingFC("Reader") { -> span { +"Reader" } }
+        val Reader = ObservingFC("Reader") { span { +"Reader" } }
 
         Reader.displayName.shouldBe("Reader")
     }
@@ -155,6 +155,7 @@ private class TestSource<T>(
     }
 }
 
+@Suppress("UNUSED_PARAMETER")
 private fun suspendRender(pending: Promise<Unit>) {
     js("throw pending")
 }

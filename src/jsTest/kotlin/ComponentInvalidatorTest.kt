@@ -6,7 +6,6 @@ import io.kotest.matchers.shouldBe
 import ru.ought.kotx.reaction.InvalidationListener
 import ru.ought.kotx.tracking.SubscriptionSource
 
-@Suppress("unused")
 val ComponentInvalidatorTests by testSuite {
     test("cleanup releases subscriptions after a partial setup failure") {
         val source = object : SubscriptionSource() {
