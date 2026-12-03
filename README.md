@@ -28,18 +28,18 @@ plugins {
 
 gitRepositories {
     checkoutsDirectory.set(file(".gradle/kotx-sources"))
-    include("kotx-core") {
+    include("kotx") {
         uri.set("https://github.com/StragaSevera/KotX.git")
-        tag.set("v0.0.1")
+        branch.set("master")
     }
     include("kotx-react") {
-        uri.set("https://github.com/StragaSevera/kotx-react.git")
-        tag.set("v0.0.1")
+        uri.set("https://github.com/StragaSevera/KotXReact.git")
+        branch.set("master")
     }
 }
 ```
 
-Both repositories are pinned to their `v0.0.1` release tags. The plugin registers them as included builds so Gradle can resolve KotX core for KotXReact and the Kotlin/JS npm tasks.
+Both repositories are checked out from their `master` branches. If pinning releases instead, use a matching pair of tags and the artifact name documented for those tags. The plugin registers them as included builds so Gradle can resolve KotX core for KotXReact and the Kotlin/JS npm tasks.
 
 In your application's `build.gradle.kts`, add KotXReact to the `jsMain` dependencies. Keep the direct core dependency if your app uses KotX state APIs.
 
